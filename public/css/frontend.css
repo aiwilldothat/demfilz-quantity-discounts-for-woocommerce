@@ -1,0 +1,70 @@
+.dqdw-pricing {
+	margin: 0 0 1.25em;
+	max-width: 480px;
+}
+
+.dqdw-pricing__table {
+	border-collapse: collapse;
+	font-size: 0.95em;
+	margin: 0;
+	width: 100%;
+}
+
+.dqdw-pricing__title {
+	caption-side: top;
+	font-weight: 600;
+	padding: 0 0 0.5em;
+	text-align: start;
+}
+
+.dqdw-pricing__table th,
+.dqdw-pricing__table td {
+	border: 1px solid rgba(128, 128, 128, 0.35);
+	padding: 0.45em 0.75em;
+	text-align: start;
+}
+
+.dqdw-pricing__table thead th {
+	background: rgba(128, 128, 128, 0.12);
+	font-weight: 600;
+}
+
+.dqdw-pricing__table tbody th {
+	font-weight: inherit;
+}
+
+/* The chosen quantity: a tint plus a solid edge, so it does not rely on colour alone. */
+.dqdw-pricing__row.is-active > * {
+	background: rgba(46, 160, 67, 0.14);
+	font-weight: 600;
+}
+
+.dqdw-pricing__row.is-active > :first-child {
+	border-inline-start: 4px solid currentColor;
+}
+
+.dqdw-pricing--off .dqdw-pricing__table {
+	opacity: 0.55;
+}
+
+.dqdw-pricing__note,
+.dqdw-pricing__live {
+	font-size: 0.95em;
+	margin: 0.5em 0 0;
+}
+
+.dqdw-pricing__note[hidden] {
+	display: none;
+}
+
+.dqdw-pricing__live:empty {
+	margin: 0;
+}
+
+.dqdw-badge {
+	color: inherit;
+	display: block;
+	font-size: 0.85em;
+	font-weight: 600;
+	margin: 0.25em 0;
+}

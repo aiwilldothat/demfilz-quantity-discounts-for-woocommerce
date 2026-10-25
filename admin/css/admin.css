@@ -1,0 +1,74 @@
+.dqdw-wrap .nav-tab-wrapper {
+	margin-bottom: 16px;
+}
+
+.dqdw-empty {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	max-width: 720px;
+	padding: 8px 24px 16px;
+}
+
+.dqdw-rules {
+	max-width: 1100px;
+}
+
+.dqdw-wide,
+.dqdw-rule-form .select2-container {
+	max-width: 520px;
+}
+
+.dqdw-roles label {
+	display: inline-block;
+	margin: 0 16px 6px 0;
+}
+
+.dqdw-tiers {
+	max-width: 420px;
+}
+
+.dqdw-tiers th,
+.dqdw-tiers td {
+	padding: 6px 8px;
+	vertical-align: middle;
+}
+
+.dqdw-tiers input {
+	max-width: 140px;
+	width: 100%;
+}
+
+.dqdw-remove-tier {
+	color: #b32d2e;
+	font-size: 20px;
+	line-height: 1;
+	min-height: 24px;
+	min-width: 24px;
+	text-decoration: none;
+}
+
+.dqdw-rule-form tr[hidden],
+#dqdw_product_data [hidden] {
+	display: none;
+}
+
+/* Product data panel: WooCommerce lays out the fieldset and legend; the selects keep their natural width
+   but never run past the panel, and the tier inputs fill their cells. */
+#dqdw_product_data select {
+	max-width: 100%;
+}
+
+#dqdw_product_data .dqdw-tiers input {
+	float: none;
+	width: 100%;
+}
+
+#dqdw_product_data .dqdw-tiers-field .description {
+	display: block;
+	margin: 6px 0 0;
+}
+
+#dqdw_product_data .dqdw-warning {
+	color: #b32d2e;
+}
