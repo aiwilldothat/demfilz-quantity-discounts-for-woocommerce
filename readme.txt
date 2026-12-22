@@ -2,7 +2,7 @@
 Contributors: demfilz
 Tags: quantity discount, bulk discount, tiered pricing, volume pricing, dynamic pricing
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.0.1
 Requires PHP: 7.4
 License: GPLv2 or later
